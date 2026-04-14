@@ -9,6 +9,7 @@
 /* Begin PBXBuildFile section */
 		10029FBC2F73286D0081308C /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 10029FBB2F73286D0081308C /* Supabase */; };
 		10029FC22F7347E10081308C /* MapboxMaps in Frameworks */ = {isa = PBXBuildFile; productRef = 10029FC12F7347E10081308C /* MapboxMaps */; };
+		108AF78F2F8EB090004E4569 /* .gitignore in Resources */ = {isa = PBXBuildFile; fileRef = 108AF78E2F8EB090004E4569 /* .gitignore */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -32,6 +33,7 @@
 		10029F8B2F7322C70081308C /* Dregs.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Dregs.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		10029F9D2F7322C80081308C /* DregsTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DregsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		10029FA72F7322C80081308C /* DregsUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DregsUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		108AF78E2F8EB090004E4569 /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -99,6 +101,7 @@
 				10029FA02F7322C80081308C /* DregsTests */,
 				10029FAA2F7322C80081308C /* DregsUITests */,
 				10029F8C2F7322C70081308C /* Products */,
+				108AF78E2F8EB090004E4569 /* .gitignore */,
 			);
 			sourceTree = "<group>";
 		};
@@ -239,6 +242,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				108AF78F2F8EB090004E4569 /* .gitignore in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -427,6 +431,8 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Dregs/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = DREGS;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.navigation";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -459,6 +465,8 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Dregs/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = DREGS;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.navigation";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;

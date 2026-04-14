@@ -2,8 +2,6 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-	<key>MBXAccessToken</key>
-	<string>pk.eyJ1Ijoid2FnYml0bGxjIiwiYSI6ImNtbmRjaTNyajE1cmEycG9md3E3djJvMjMifQ.DauASISqcWbdKbf-FJxbEg</string>
 	<key>&lt;key&gt;NSLocationWhenInUseUsageDescription&lt;/key&gt;
 &lt;string&gt;Dregs needs your location to track routes and pickups.&lt;/string&gt;</key>
 	<string>Dregs Would Like to Use Your Location</string>

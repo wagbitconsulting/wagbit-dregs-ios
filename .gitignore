@@ -1,0 +1,97 @@
+# Xcode
+#
+# Source: https://github.com/github/gitignore/blob/main/Swift.gitignore
+# Customized to also ignore secrets and local config files
+
+# Build artifacts
+build/
+DerivedData/
+
+# Xcode user settings
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+xcuserdata/
+
+# SwiftPM
+.swiftpm/
+.build/
+Package.resolved
+
+# CocoaPods
+Pods/
+
+# Carthage
+Carthage/Build/
+
+# Accio dependency management
+Dependencies/
+.accio/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+fastlane/readme.md
+
+# Code Coverage
+*.xccovreport
+*.xccovarchive
+
+# Archives
+*.xcarchive
+
+# Playgrounds
+timeline.xctimeline
+playground.xcworkspace
+
+# iOS specific
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager artifacts
+/.build/
+
+# User-specific files
+*.swp
+*.swo
+.DS_Store
+*.orig
+
+# Secrets and local config
+.env
+.env.*
+*.secret
+*.secrets
+*.local
+*.private
+secrets/
+config.local.json
+Config.local.plist
+*/.netrc:4
+*/Info.plist:6
+
+# Common credential files
+.netrc
+.git-credentials
+
+# Ignore any local configuration plist/json that may contain tokens
+**/Secrets.plist
+**/Secrets.json
+**/PrivateConfig.plist
+**/PrivateConfig.json
+**/.netrc
+**/Info.plist
+
+# Mapbox token cache files (if any)
+.mapbox/
+
+# Ignore Xcode previews cache
+*.preview-thumbnails
+*.previews
+
+# Firebase/GoogleService (if you plan to manage via CI)
+# Uncomment if you do not want to commit GoogleService-Info.plist
+# GoogleService-Info.plist
